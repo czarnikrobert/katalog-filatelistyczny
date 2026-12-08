@@ -81,14 +81,6 @@ export function Layout() {
         <Outlet />
       </main>
 
-      <footer className="mx-auto max-w-7xl border-t border-line px-4 py-6 text-xs leading-relaxed text-subtle md:px-8 print:hidden">
-        Grafiki znaczków:{' '}
-        <a href="https://www.kzp.pl" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-navy-700">
-          Katalog Znaków Pocztowych — kzp.pl
-        </a>{' '}
-        (Marek Jedziniak), wykorzystane za zgodą autora serwisu.
-      </footer>
-
       <nav
         className={`fixed inset-x-0 bottom-0 z-30 grid print:hidden ${session ? 'grid-cols-5' : 'grid-cols-3'} border-t border-line bg-paper-50/80 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden`}
       >
